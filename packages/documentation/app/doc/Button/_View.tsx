@@ -1,5 +1,5 @@
 import { Breadcrumb, BreadcrumbLink } from "@arkyn/components";
-import { Badge, ScanLine } from "lucide-react";
+import { Badge, SquareMousePointer } from "lucide-react";
 
 import { Container } from "~/components/Container";
 import { NavigationButton } from "~/components/NavigationButton";
@@ -58,9 +58,9 @@ function View() {
           to="/v1/components/badge"
         />
         <NavigationButton
-          icon={ScanLine}
-          label="Divider"
-          to="/v1/components/divider"
+          icon={SquareMousePointer}
+          label="IconButton"
+          to="/v1/components/icon-button"
         />
       </NavigationContainer>
     </Container>
