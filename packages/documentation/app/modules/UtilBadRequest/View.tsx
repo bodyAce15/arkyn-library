@@ -23,8 +23,8 @@ function View() {
 
         <Introduction />
         <ImportUtil />
-        <Use />
         <Props />
+        <Use />
 
         <NavigationContainer>
           <NavigationButton
@@ -41,10 +41,10 @@ function View() {
       </Container>
 
       <SubMenu>
-        <SubMenuLink id="badrequest">badRequest</SubMenuLink>
+        <SubMenuLink id="badrequest">Introdução</SubMenuLink>
         <SubMenuLink id="importar">Importar</SubMenuLink>
-        <SubMenuLink id="uso">Uso</SubMenuLink>
         <SubMenuLink id="propriedades">Propriedades</SubMenuLink>
+        <SubMenuLink id="uso">Uso</SubMenuLink>
       </SubMenu>
     </>
   );
