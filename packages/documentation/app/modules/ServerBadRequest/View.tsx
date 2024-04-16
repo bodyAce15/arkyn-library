@@ -1,15 +1,7 @@
 import { Breadcrumb, BreadcrumbLink } from "@arkyn/components";
-import { Ambulance, CreditCard } from "lucide-react";
 
-import {
-  Container,
-  NavigationButton,
-  NavigationContainer,
-  SubMenu,
-  SubMenuLink,
-} from "~/components";
-
-import { Introduction, ImportUtil, Use } from "./components";
+import { Container, SubMenu, SubMenuLink } from "~/components";
+import { ImportUtil, Introduction, Use } from "./components";
 
 function View() {
   return (
@@ -26,19 +18,6 @@ function View() {
         <Introduction />
         <ImportUtil />
         <Use />
-
-        <NavigationContainer>
-          <NavigationButton
-            icon={Ambulance}
-            label="@arkyn/server"
-            to="/v1/server"
-          />
-          <NavigationButton
-            icon={CreditCard}
-            label="calculateCardInstallment"
-            to="/v1/server/calculate-card-installment"
-          />
-        </NavigationContainer>
       </Container>
 
       <SubMenu>
