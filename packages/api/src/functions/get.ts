@@ -2,8 +2,7 @@ import type { GetDTO, ResponseDTO } from "@arkyn/types";
 import { sendInboxFlow } from "../sendInboxFlow";
 
 const get: GetDTO = async (url, config) => {
-  const { cached, cached_type, headers, inbox_flow, redis_config, token } =
-    config;
+  const { headers, inbox_flow, token } = config;
 
   let responseConfig: Response | Object = {};
 
@@ -21,7 +20,7 @@ const get: GetDTO = async (url, config) => {
 
   await fetch(url, fetchHeaders)
     .then(async (response) => {
-      return await response
+      await response
         .json()
         .then((data) => {
           responseConfig = response;
