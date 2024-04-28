@@ -5,6 +5,7 @@ const Container = styled.main`
   flex-direction: column;
   gap: 16px;
   height: min-content;
+  flex: 1;
 `;
 
 export { Container };
