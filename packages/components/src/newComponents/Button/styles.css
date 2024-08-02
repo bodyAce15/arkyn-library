@@ -29,10 +29,6 @@
   color: #fff;
 }
 
-.arkyn_button.solid:disabled {
-  opacity: 0.4;
-}
-
 .arkyn_button.solid.primary {
   background-color: rgba(var(--spotlights-primary), 1);
 }
