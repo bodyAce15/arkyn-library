@@ -18,28 +18,29 @@ const serialize = (node) => {
     }
     if (SlateElement.isElement(node)) {
         const children = node.children.map((n) => serialize(n)).join("");
+        const alignStyle = node.align || "left";
         switch (node.type) {
             case "paragraph":
-                return `<p>${children}</p>`;
+                return `<p class="align_${alignStyle}">${children}</p>`;
             case "blockQuote":
-                return `<blockquote>${children}</blockquote>`;
+                return `<blockquote class="align_${alignStyle}">${children}</blockquote>`;
             case "bulletedList":
-                return `<ul>${children}</ul>`;
+                return `<ul class="align_${alignStyle}">${children}</ul>`;
             case "headingOne":
-                return `<h1>${children}</h1>`;
+                return `<h1 class="align_${alignStyle}">${children}</h1>`;
             case "headingTwo":
-                return `<h2>${children}</h2>`;
+                return `<h2 class="align_${alignStyle}">${children}</h2>`;
             case "listItem":
-                return `<li>${children}</li>`;
+                return `<li class="align_${alignStyle}">${children}</li>`;
             case "numberedList":
-                return `<ol>${children}</ol>`;
+                return `<ol class="align_${alignStyle}">${children}</ol>`;
             default:
                 return children;
         }
     }
     return "";
 };
-const getHtmlFromSlate = (editor) => {
-    return editor.children.map((node) => serialize(node)).join("");
+const getHtmlFromRichTextValue = (value) => {
+    return value.map((node) => serialize(node)).join("");
 };
-export { getHtmlFromSlate };
+export { getHtmlFromRichTextValue };
