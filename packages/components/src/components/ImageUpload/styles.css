@@ -5,6 +5,8 @@
 }
 
 .arkynImageUpload {
+  outline: 1px solid transparent;
+
   border-width: 1px;
   border-color: var(--border);
   border-radius: var(--rounded-inputs);
@@ -26,4 +28,5 @@
 
 .arkynImageUpload.hasError {
   border-color: rgb(var(--spotlight-danger));
+  outline-color: Ørgb(var(--spotlight-danger));
 }
